@@ -1,9 +1,35 @@
-## Hi there 👋
+## My Personal Portofolio
 
 <!--
-**AndreynaVSC855-pro/AndreynaVSC855-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**A personal Website Showing my background, Software Engineering Skills, Projects, and contact information.
 
-Here are some ideas to get you started:
+![Status](https://img.shields.io/badge/status-completed-green)
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![License](https://img.shields.io/badge/license-MIT-yellow)
+
+## Screenshot
+
+
+## Live Demo
+
+## Features
+**About Me**
+My Name is LEKE MOFACK ANDREYNA MOREEN, an aspiring Full-stack software engineer at YIBS ISEST.
+**Skills**
+
+**Project Showcase**
+
+**Education**
+
+**Contact**
+
+**Responsive Designs**
+
+**Navigation Menu**
+
+
+
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...

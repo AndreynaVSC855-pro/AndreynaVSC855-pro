@@ -47,7 +47,12 @@ My Name is LEKE MOFACK ANDREYNA MOREEN, an aspiring Full-stack software engineer
   ### Contributing
   Contributions and suggestions are welcome.
   If you want to improve this portofolio:
-  -
+
+
+  - [Contributing Guidlines](CONTRIBUTING.md)
+  - [Pull Request Template](.github/Pull_request_template.md)
+
+    Please follow these guidelines before submitting a Pull Request.
 
 <!--
 - 🔭 I’m currently working on ...

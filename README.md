@@ -13,7 +13,7 @@
 
 ## Features
 **About Me**
-My Name is LEKE MOFACK ANDREYNA MOREEN, an aspiring Full-stack software engineer at YIBS ISEST.
+My Name is **LEKE MOFACK ANDREYNA MOREEN**, an aspiring Full-stack software engineer at YIBS ISEST.
 ### Skills
 
 
